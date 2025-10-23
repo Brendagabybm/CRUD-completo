@@ -1,0 +1,65 @@
+body { 
+  font-family: Arial; 
+  margin: 20px; 
+  background: #f5f0e6;  /* marrom clarinho */
+}
+
+h2 { 
+  text-align: center; 
+  color: #5c4033;  /* marrom escuro */
+}
+
+.form { 
+  text-align: center; 
+  margin-bottom: 15px; 
+}
+
+input, button { 
+  margin: 6px; 
+  padding: 8px 12px; 
+  border-radius: 20px;  /* cantos mais arredondados */
+  border: 1px solid #a67c52; /* marrom médio */
+  outline: none;
+  font-size: 14px;
+}
+
+input { 
+  background-color: #fff3e6; /* tom claro para inputs */
+  color: #5c4033;
+}
+
+input:focus {
+  border-color: #5c4033; /* contorno escuro ao focar */
+}
+
+button {
+  cursor: pointer;
+  background-color: #8b5e3c;  /* marrom médio para botão */
+  color: white;
+  border: none;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #5c4033; /* marrom escuro ao passar o mouse */
+}
+
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  background: #fff3e6; /* fundo da tabela tom claro */
+  border-radius: 15px; 
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+th, td { 
+  border: 1px solid #a67c52; /* marrom médio */
+  padding: 8px; 
+  text-align: center; 
+  color: #5c4033; /* texto marrom escuro */
+}
+
+th { 
+  background-color: #d2b48c; /* marrom claro para cabeçalho */
+}
